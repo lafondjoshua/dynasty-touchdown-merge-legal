@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support — Dynasty: Touchdown Merge</title>
+<style>
+:root {
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --ink: #1a2230;
+  --muted: #5b6b7c;
+  --accent: #2d4f74;
+  --border: rgba(20,30,45,0.1);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d141f;
+    --surface: #131b28;
+    --ink: #e8ecf1;
+    --muted: #93a1b3;
+    --accent: #7bacdd;
+    --border: rgba(255,255,255,0.1);
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, system-ui, sans-serif;
+  font-size: 16.5px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 64px 24px 100px;
+}
+header {
+  margin-bottom: 40px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+}
+.eyebrow {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+h1 {
+  font-family: Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(30px, 6vw, 38px);
+  line-height: 1.15;
+  margin: 0;
+}
+.lede {
+  font-size: 17.5px;
+  max-width: 58ch;
+  margin: 0 0 40px;
+}
+.contact-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 28px;
+  margin-bottom: 40px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.contact-card .icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 22px;
+}
+.contact-card .label {
+  font-size: 12.5px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+.contact-card a {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.contact-card a:hover { text-decoration: underline; }
+.response-note {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+section.faq { margin-bottom: 32px; }
+h2 {
+  font-family: Georgia, serif;
+  font-weight: 600;
+  font-size: 22px;
+  margin: 0 0 20px;
+}
+.qa { margin-bottom: 22px; }
+.qa:last-child { margin-bottom: 0; }
+.qa .q { font-weight: 600; margin-bottom: 6px; }
+.qa .a { color: var(--muted); max-width: 62ch; }
+footer {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+  color: var(--muted);
+}
+footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="eyebrow">Dynasty: Touchdown Merge</div>
+    <h1>Support</h1>
+  </header>
+
+  <p class="lede">Running into a bug, have a question about the game, or just want to say hi? Reach out directly — every message is read by the actual developer, not a support queue.</p>
+
+  <div class="contact-card">
+    <div class="icon">&#9993;&#65039;</div>
+    <div>
+      <div class="label">Email</div>
+      <a href="mailto:thaitalian18@gmail.com">thaitalian18@gmail.com</a>
+      <div class="response-note">Typically replies within a few days.</div>
+    </div>
+  </div>
+
+  <section class="faq">
+    <h2>Common Questions</h2>
+    <div class="qa">
+      <div class="q">I lost my progress after reinstalling the app.</div>
+      <div class="a">All game data (roster, season progress, cards, high scores) is stored only on your device. Reinstalling, restoring from a different backup, or switching devices without an iCloud/device transfer will not carry progress over.</div>
+    </div>
+    <div class="qa">
+      <div class="q">A purchase didn't go through, or I was charged but didn't receive my items.</div>
+      <div class="a">All purchases are processed by Apple, not by us directly. If a purchase failed to grant its reward, email the address above with your purchase date and the pack you bought, and it'll be looked into directly.</div>
+    </div>
+    <div class="qa">
+      <div class="q">I found a bug or the game crashed.</div>
+      <div class="a">Email a short description of what you were doing when it happened — which screen, what you tapped, and what went wrong. Screenshots help a lot.</div>
+    </div>
+    <div class="qa">
+      <div class="q">Where's your privacy policy?</div>
+      <div class="a"><a href="./privacy.html">Right here</a>, also linked from the App Store listing.</div>
+    </div>
+  </section>
+
+  <footer>Dynasty: Touchdown Merge &mdash; &copy; 2026 Joshua Lafond</footer>
+</div>
+</body>
+</html>
